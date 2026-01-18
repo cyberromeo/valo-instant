@@ -262,7 +262,7 @@ export default function Dashboard() {
     };
 
     return (
-        <div className="flex h-screen w-full bg-background overflow-hidden relative">
+        <div className="flex h-dvh w-full bg-background overflow-hidden relative">
             {/* --- BACKGROUND EFFECTS --- */}
             <div className="absolute inset-0 z-0 pointer-events-none">
                 {/* Noise Removed */}

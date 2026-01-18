@@ -24,7 +24,7 @@ export default function PartyGrid({ title, lobbies, icon, onDelete, currentUserI
             </div>
 
             {/* Grid Content */}
-            <div className="overflow-y-auto pr-2 space-y-4 h-full custom-scrollbar">
+            <div className="overflow-y-auto pr-2 space-y-4 h-full custom-scrollbar pb-24 md:pb-0">
                 {lobbies.length === 0 ? (
                     <div className="h-40 flex items-center justify-center border border-dashed border-white/10 text-muted-foreground font-mono text-sm">
                         NO SIGNALS DETECTED
