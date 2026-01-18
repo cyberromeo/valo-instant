@@ -129,7 +129,7 @@ export default function Home() {
                 </header>
 
                 {/* Main Title Overlay (Small, Crisp) - Fades in from left */}
-                <div className="absolute bottom-[10%] md:bottom-auto md:top-[20%] left-[5%] md:left-[10%] animate-in fade-in slide-in-from-left-4 duration-1000 delay-500 pointer-events-auto">
+                <div className="absolute bottom-24 md:bottom-auto md:top-[20%] left-[5%] md:left-[10%] animate-in fade-in slide-in-from-left-4 duration-1000 delay-500 pointer-events-auto">
                     <div className="space-y-6">
                         <div className="space-y-2">
                             <div className="flex items-center gap-3 mb-2">

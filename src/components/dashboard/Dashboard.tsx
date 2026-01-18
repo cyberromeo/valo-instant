@@ -28,7 +28,7 @@ const generateMockLobbies = (mode: string, count: number, region = "US-East"): P
     }));
 };
 
-import { fetchAgents } from "@/lib/agents";
+import { fetchAgents, getAgentRoles } from "@/lib/agents";
 import { Agent } from "@/types/agent";
 
 // ... existing imports
@@ -59,6 +59,7 @@ export default function Dashboard() {
     useEffect(() => {
         const loadAgents = async () => {
             const data = await fetchAgents();
+            await getAgentRoles(); // Pre-fetch roles
             setAgents(data.sort((a, b) => a.displayName.localeCompare(b.displayName)));
         };
         loadAgents();

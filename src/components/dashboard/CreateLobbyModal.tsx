@@ -121,8 +121,8 @@ export default function CreateLobbyModal({ isOpen, onClose, onSubmit, defaultReg
                 onClick={onClose}
             ></div>
 
-            <div className="relative w-full max-w-2xl bg-card border border-white/10 p-1 clip-path-slant-sm animate-in fade-in zoom-in-95 duration-200 shadow-[0_0_50px_rgba(0,0,0,0.5)]">
-                <div className="bg-black/40 p-6 clip-path-slant-sm relative overflow-hidden flex flex-col md:flex-row gap-6">
+            <div className="relative w-full max-w-2xl bg-card border border-white/10 p-1 clip-path-slant-sm animate-in fade-in zoom-in-95 duration-200 shadow-[0_0_50px_rgba(0,0,0,0.5)] max-h-[85vh] overflow-y-auto custom-scrollbar">
+                <div className="bg-black/40 p-4 md:p-6 clip-path-slant-sm relative overflow-hidden flex flex-col md:flex-row gap-6">
                     {/* Left Side: Form */}
                     <div className="flex-1 space-y-6">
                         {/* Header */}
